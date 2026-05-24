@@ -1,0 +1,6 @@
+{
+  "name": "React Vite Starter",
+  "description": "A beautiful, fully configured React and Tailwind CSS starter template for Google AI Studio builders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
